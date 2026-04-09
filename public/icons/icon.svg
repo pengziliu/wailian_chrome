@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="20" fill="#2563eb"/>
+  <g transform="translate(24, 28)" fill="none" stroke="white" stroke-width="5" stroke-linecap="round">
+    <!-- 外链图标 -->
+    <rect x="0" y="8" width="48" height="56" rx="6" fill="none"/>
+    <path d="M32 8 L32 0 L64 0 L64 32 L56 32" fill="none"/>
+    <line x1="32" y1="0" x2="72" y2="40"/>
+    <line x1="56" y1="0" x2="72" y2="16"/>
+    <!-- AI 闪光 -->
+    <circle cx="36" cy="36" r="4" fill="#fbbf24" stroke="none"/>
+    <line x1="36" y1="28" x2="36" y2="24" stroke="#fbbf24" stroke-width="2"/>
+    <line x1="36" y1="44" x2="36" y2="48" stroke="#fbbf24" stroke-width="2"/>
+    <line x1="28" y1="36" x2="24" y2="36" stroke="#fbbf24" stroke-width="2"/>
+    <line x1="44" y1="36" x2="48" y2="36" stroke="#fbbf24" stroke-width="2"/>
+  </g>
+</svg>

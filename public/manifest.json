@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "外链助手 - AI 外链提交自动化工具",
+  "description": "AI 驱动的浏览器插件，自动识别外链、检测提交入口、智能填写提交表单",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "外链助手"
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "permissions": [
+    "activeTab",
+    "sidePanel",
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
